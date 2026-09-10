@@ -1,0 +1,15 @@
+LangChain is a framework for building applications powered by language
+models. It provides abstractions for chaining together prompts, models,
+tools, and memory so that developers don't have to write that orchestration
+logic from scratch for every project.
+
+Core building blocks include PromptTemplates for structuring inputs, chat
+models as a common interface across providers (OpenAI, Anthropic, local
+models via Ollama, etc.), output parsers for turning raw model output into
+structured data, and retrievers for pulling relevant context out of a
+document store. LangChain Expression Language (LCEL) uses the `|` operator
+to compose these pieces into a single runnable chain.
+
+LangChain also supports agents: instead of a fixed sequence of steps, an
+agent is given a set of tools and lets the model decide, at each step,
+whether to call a tool, and which one, before producing a final answer.
